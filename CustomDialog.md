@@ -1,0 +1,1 @@
+・Promiseとasync／awaitを利用する。
